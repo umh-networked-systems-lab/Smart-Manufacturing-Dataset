@@ -1,0 +1,186 @@
+# Smart Manufacturing Dataset
+
+## Overview
+
+This repository provides open industrial datasets that capture the data generated across an entire plant, together with the identity, position (including mobile nodes), and operational state of the plant components. The datasets were generated using a detailed digital model of an industrial plant developed in Visual Components [1]. The model simulates all production processes, material flows, and machine interactions over 24-hour production cycles. Multiple datasets are provided for scenarios with varying numbers of AGVs transporting materials within the plant, under both normal operating conditions and abnormal situations, such as AGV malfunctions that disrupt production and affect data generation. 
+
+The digital model of the industrial plant is available in: https://github.com/uwicore/Visual-Components_Industrial-Plant-Layout
+
+These datasets accompany the paper:
+
+M. Carmen Lucas-Estañ, Javier Gozálvez, Eloy González-Amor, Jorge Gómez-Jerez, Fernando Ubis, "Open Industrial Datasets for Data-Driven Industrial Networks and Manufacturing Systems", in XXXX.
+
+Final version available at: XXXXX
+
+Post-print version available at: XXXXX
+
+In order to comply with our sponsor guidelines, we would appreciate if any publication using these datasets references the above-mentioned publication.
+
+---
+
+## Repository Contents
+
+### 1. Datasets
+
+The datasets are provided in CSV format and correspond to 24-hour production cycles of the industrial plant.
+
+Each scenario includes:
+- Communication traffic logs  
+- Component operational states  
+- Spatial positions of devices and machines  
+- AGV malfunction events (when applicable)  
+
+All files share a common time reference, enabling joint analysis across datasets.
+
+---
+
+### 2. Visual Components Python Scripts
+
+This repository includes the Python script-type behaviours embedded in Visual Components that were used to:
+
+- Generate periodic and event-driven industrial messages  
+- Log communication events  
+- Log component positionand operational states
+- Export datasets in CSV format  
+
+These scripts implement the data generation logic described in the paper.
+
+The industrial plant layout and the scripts implementing AGV malfunction modelling are maintained in a separate repository.
+
+---
+
+### 3. MATLAB Analysis Scripts
+
+The repository also provides MATLAB scripts used to analyze the datasets and reproduce key results from the paper, including:
+
+- Traffic volume and inter-message interval analysis  
+- Impact of AGV malfunctions on data generation  
+
+These scripts are provided as reference implementations for further research.
+
+---
+
+## Dataset Description
+
+### Industrial plant overview 
+
+
+### Datasets
+
+We openly release six 24-hour datasets that capture the data generated in the industrial plant along with the position and operational states of each component in the plant. Datasets have been collected for scenarios with 2, 3, and 5 AGVs transporting materials between the storage warehouse and the production lines. Datasets have been produced under normal conditions where all AGVs, devices, and machines function adequately without interruption, and when AGV malfunctions may occur. 
+
+**Table I. Datasets generated**
+
+| Dataset                     | Conditions     | Number of AGVs |
+|-----------------------------|---------------|----------------|
+| Dataset_Normal_2AGVs        | Normal        | 2              |
+| Dataset_Normal_3AGVs        | Normal        | 3              |
+| Dataset_Normal_5AGVs        | Normal        | 5              |
+| Dataset_Malfunctions_2AGVs | Malfunctions  | 2              |
+| Dataset_Malfunctions_3AGVs | Malfunctions  | 3              |
+| Dataset_Malfunctions_5AGVs | Malfunctions  | 5              |
+
+
+Each dataset includes several csv files that record different types of information.
+
+- data_communications.csv: Logs all industrial messages exchanged in the plant.
+- data_states.csv: Records the operational state of each component over time.
+- data_positions.csv: Tracks the spatial position of all mobile and static components.
+- data_Malfunctions_AGV#Y.csv: Logs AGV malfunction and repair events for AGV #Y.
+
+The timestamp associated with each entry enables temporal alignment among the different files, thereby linking message generation to both variations in component operational states and the positions of the nodes involved.
+
+#### data_communications.csv 
+
+The file contains one entry for each message generated during the execution of the scenario. Each entry includes the following information: 
+- Iteration: an integer that sequentially indexes each message in the order it was generated.
+- Timestamp: the time (in ms) at which the message was generated, measured from the start of the scenario execution. 
+- Origin and Destination: the components that serve as the origin and destination of the message, respectively. 
+- Message Type: a string indicating the type of message generated.
+- Communication Type and Periodicity: indicate whether the message is periodic (p) or aperiodic (a), and the periodicity of the messages (in ms) in case of periodic messages.
+- Data Size: the amount of data transmitted in the message (in bytes).
+- Latency and Reliability: the maximum latency (in ms) allowed for the message, and the required percentage of messages that must be delivered within this latency threshold.
+- ACK: indicates whether an acknowledgement is required (true or false).
+
+#### data_positions.csv 
+
+The file contains information about the position and orientation of all components in the industrial plant throughout the scenario execution. At the start of the execution, the initial positions and orientations of all components are recorded. A new entry is added each time the position or orientation of a component changes by more than a predefined threshold (1 mm in the provided datasets) during the scenario execution. Each entry in the file includes the following data:
+- Iteration: an integer that sequentially indexes each entry in the file according to the order in which it was generated.
+- Name: the name of the component.
+- Time: the time (in ms) at which the position and orientation are recorded, relative to the start of the scenario execution.
+- Position_X, Position_Y and Position_Z: the X, Y, and Z coordinates of the component within the scenario, measured relative to the center of the layout.
+- Orientation_X, Orientation_Y and Orientation_Z: the angular orientation of the component, in degrees, with respect to the global reference axes of the scenario. 
+
+#### data_states.csv 
+
+The file contains information about the operational state of the components. A component may transition between various states, such as Blocked, Busy, BusyHandling, BusyWorking, Idle, InTransit, Moving, Picking, Placing, Transporting, Broken, or Under Repair; we should note that the set of possible states may differ depending on the type of component. At the start of the scenario execution, the initial state of all components is recorded. A new entry is added each time a component transitions to a new state. Each entry in the file includes the following data:
+
+- TimeStamp: the time (in ms) at which the component transitions to a new state, measured relative to the start of the scenario execution.
+- Component: the name of the component.
+- State: the new operational state of the component.
+
+#### data_Malfunctions_AGV#Y.csv 
+
+The file contains information about malfunctions experienced by AGV #Y and repair times. Each entry in the file details:
+
+- TimeStamp: the time in milliseconds (ms) when a malfunction occurs or the AGV is repaired, measured from the start of the scenario execution.
+- Component: the name of the specific AGV.
+- Failure: a numerical identifier indicating the type of malfunction that occurred.
+- Broken: a boolean value where true signifies an AGV malfunction has taken place, and false indicates the AGV has been repaired.
+
+
+### Scenarios Covered
+
+- Different numbers of AGVs (e.g., 2, 3, and 5)
+- Normal operation (no malfunctions)
+- Operation with AGV malfunctions modelled using exponential MTBF/MTTR distributions
+
+---
+
+## Repository Structure
+
+```
+├── datasets/
+│   ├── scenario_2AGV_normal/
+│   ├── scenario_2AGV_malfunctions/
+│   ├── scenario_3AGV_normal/
+│   └── ...
+│
+├── visual_components_scripts/
+│   ├── CommunicationModule.py
+│   ├── MessageLogger.py
+│   └── ...
+│
+├── matlab_analysis/
+│   ├── traffic_analysis.m
+│   ├── malfunction_impact.m
+│   └── ...
+│
+└── README.md
+```
+
+---
+
+## Intended Use
+
+The datasets are suitable for:
+- AI/ML model training and validation  
+- Industrial traffic modelling and characterization  
+- Fault and anomaly impact analysis  
+- Network dimensioning and performance evaluation  
+- Edge computing and resource management studies  
+
+---
+
+## Related Repository
+
+Industrial Plant Digital Model and AGV Malfunctions  
+(Link to companion repository)
+
+---
+
+## Citation
+
+If you use these datasets or scripts, please cite:
+
+[Authors], “[Paper Title],” [Conference/Journal], [Year].

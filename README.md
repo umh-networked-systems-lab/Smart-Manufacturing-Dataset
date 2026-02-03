@@ -60,9 +60,47 @@ These scripts are provided as reference implementations for further research.
 
 ---
 
+## Repository Structure
+
+```
+├── datasets/
+│   ├── scenario_2AGV_normal/
+│   ├── scenario_2AGV_malfunctions/
+│   ├── scenario_3AGV_normal/
+│   ├── scenario_3AGV_malfunctions/
+│   ├── scenario_5AGV_normal/
+│   └── scenario_5AGV_malfunctions/
+│
+├── visual_components_scripts/
+│   ├── CommunicationModule.py
+│   └── MessageLogger.py
+│
+├── matlab_analysis/
+│   ├── XXXXXX.m
+│   ├── XXXXXX.m
+│   └── ...
+│
+├── figures/
+│   └── ...
+│
+└── README.md
+```
+
+---
+
 ## Dataset Description
 
 ### Industrial plant overview 
+
+The plant is organized into three main areas: a storage warehouse for steel sheets prior to production, a production area comprising three parallel press lines, and a shipping warehouse where the finished products are stored. Automated Guided Vehicles (AGVs) transport steel sheets from the storage warehouse to the press lines for processing. At the end of each production line, the processed material undergoes a quality control procedure, during which defective processed products are discarded. Products that successfully pass the quality inspection are collected by human operators, who arrange them into boxes. A forklift then transports these boxes to the shipping warehouse. In addition, the plant features a centralized monitoring system that collects status and operational data from the entire facility. Fig. 1 provides an overview of the industrial plant. 
+
+<p align="center">
+  <img src="figures/Plant_overview.png" width="500">
+</p>
+
+<p align="center">
+  <em>Figure 1. Industrial production plant.</em>
+</p>
 
 
 ### Datasets
@@ -134,30 +172,6 @@ The file contains information about malfunctions experienced by AGV #Y and repai
 - Different numbers of AGVs (e.g., 2, 3, and 5)
 - Normal operation (no malfunctions)
 - Operation with AGV malfunctions modelled using exponential MTBF/MTTR distributions
-
----
-
-## Repository Structure
-
-```
-├── datasets/
-│   ├── scenario_2AGV_normal/
-│   ├── scenario_2AGV_malfunctions/
-│   ├── scenario_3AGV_normal/
-│   └── ...
-│
-├── visual_components_scripts/
-│   ├── CommunicationModule.py
-│   ├── MessageLogger.py
-│   └── ...
-│
-├── matlab_analysis/
-│   ├── traffic_analysis.m
-│   ├── malfunction_impact.m
-│   └── ...
-│
-└── README.md
-```
 
 ---
 

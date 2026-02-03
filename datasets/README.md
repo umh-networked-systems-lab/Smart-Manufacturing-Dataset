@@ -5,7 +5,7 @@ The datasets capture the data generated across an entire plant. All processes in
 Figure 1 illustrates the data exchange among the devices and nodes involved in the storage warehouse, and Figure 2 illustrates the data exchange during the manufacturing of a steel sheet in a production line. For clarity, only aperiodic messages are shown. Messages are annotated with numerical labels. Thick green arrows illustrate transport operation. The Warehouse Management System (WMS) and the AGV controller are software entities and are depicted as separate computational nodes solely for illustrative purposes; in a real deployment, they may be hosted on the same node in Figure 1. In Figure 2, robot controllers are shown as separate computational nodes for clarity, although they may be deployed on the same or different nodes in practice. Please, refer to [1] for a detailed explanation of the data exchange in the industrial plant.
 
 <p align="center">
-  <img src="figures/Message_flow_warehouse.png" width="700">
+  <img src="../figures/Message_flow_warehouse.png" width="700">
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@ Figure 1 illustrates the data exchange among the devices and nodes involved in t
 </p>
 
 <p align="center">
-  <img src="figures/Message_flow_Production_line.png" width="500">
+  <img src="../figures/Message_flow_Production_line.png" width="700">
 </p>
 
 <p align="center">

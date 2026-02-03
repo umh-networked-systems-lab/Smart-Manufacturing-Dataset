@@ -166,13 +166,6 @@ The file contains information about malfunctions experienced by AGV #Y and repai
 - Failure: a numerical identifier indicating the type of malfunction that occurred.
 - Broken: a boolean value where true signifies an AGV malfunction has taken place, and false indicates the AGV has been repaired.
 
-
-### Scenarios Covered
-
-- Different numbers of AGVs (e.g., 2, 3, and 5)
-- Normal operation (no malfunctions)
-- Operation with AGV malfunctions modelled using exponential MTBF/MTTR distributions
-
 ---
 
 ## Intended Use
@@ -186,15 +179,29 @@ The datasets are suitable for:
 
 ---
 
-## Related Repository
-
-Industrial Plant Digital Model and AGV Malfunctions  
-(Link to companion repository)
+# Contact
+Feel free to contact the corresponding authors M.Carmen Lucas-Estañ (m.lucas@umh.es) or Javier Gozálvez (j.gozalvez@umh.es) if you have any question about the datasets.
 
 ---
 
-## Citation
+# License
+The code and layout is protected under the CC-SA 4.0 license.
 
-If you use these datasets or scripts, please cite:
+Copyright (c) 2026 Universidad Miguel Hernández de Elche
 
-[Authors], “[Paper Title],” [Conference/Journal], [Year].
+The datasets used in the research presented in this article, and distributed as CC-SA 4.0, have been created using the 3D simulation solution Visual Components Premium 4.0 (Release 4.10). The simulations for generating the datasets have been done using the simulation models available in Visual Components´ electronic catalog, which simulate real equipment. Use of Visual Components 4.0 (Release 4.10) requires a valid license and acceptance of the EULA.
+
+VISUAL COMPONENTS OY SHALL IN NO EVENT BE LIABLE FOR THE USE OF THE DATASETS GENERATED WITH ITS SIMULATION SOLUTIONS AND SIMULATION MODELS AND THE RESULTS DERIVED THEREFROM.
+
+---
+
+# Acknowledgements
+XXXXXXXX
+XXXXXXXX
+XXXXXXXX.
+
+---
+
+# References
+
+[1] Visual Components. *Visual Components website*. https://www.visualcomponents.com

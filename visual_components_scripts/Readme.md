@@ -51,7 +51,7 @@ Periodic messages are generated within the OnRun() method of the CommunicationMo
 The sendMsg() method writes the message metadata into the CommunicationModule signal of the component. Any other component connected to this signal can access the message information whenever the signal value is updated. This mechanism is used by the MessageLogger to collect and store all periodic messages generated in the scenario.
 
 <p align="center">
-  <img src="../figures/CommModuleScript_PeriodicMessages.png" width="200">
+  <img src="../figures/CommModuleScript_PeriodicMessages.png" width="300">
 </p>
 
 <p align="center">
@@ -67,7 +67,7 @@ When such an event occurs, the component updates the ComTriggerSignal with a val
 Inside the OnSignal() method, the script determines which message should be generated based on the received event identifier and then invokes the sendMsg() method. As in the periodic case, the message metadata is written to the CommunicationModule signal, making it available to all connected components.
 
 <p align="center">
-  <img src="../figures/CommModuleScript_AperiodicMessages.png" width="300">
+  <img src="../figures/CommModuleScript_AperiodicMessages.png" width="400">
 </p>
 
 <p align="center">

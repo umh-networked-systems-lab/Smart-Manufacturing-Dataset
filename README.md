@@ -64,6 +64,7 @@ These scripts are provided as reference implementations for further research.
 
 ```
 ├── datasets/
+│   ├── README.md
 │   ├── scenario_2AGV_normal/
 │   ├── scenario_2AGV_malfunctions/
 │   ├── scenario_3AGV_normal/
@@ -72,6 +73,7 @@ These scripts are provided as reference implementations for further research.
 │   └── scenario_5AGV_malfunctions/
 │
 ├── visual_components_scripts/
+│   ├── README.md
 │   ├── CommunicationModule.py
 │   └── MessageLogger.py
 │

@@ -2,9 +2,7 @@
 
 ## Overview
 
-This repository provides open industrial datasets that capture the data generated across an entire plant, together with the identity, position (including mobile nodes), and operational state of the plant components. The datasets were generated using a detailed digital model of an industrial plant developed in Visual Components [1]. The model simulates all production processes, material flows, and machine interactions over 24-hour production cycles. Multiple datasets are provided for scenarios with varying numbers of AGVs transporting materials within the plant, under both normal operating conditions and abnormal situations, such as AGV malfunctions that disrupt production and affect data generation. 
-
-The digital model of the industrial plant is available in: https://github.com/uwicore/Visual-Components_Industrial-Plant-Layout
+This repository provides open industrial datasets that capture the data generated across an entire plant, together with the identity, position (including mobile nodes), and operational state of the plant components. The datasets were generated using a detailed digital model of an industrial plant developed in Visual Components [1], that is also available in this repository. The model simulates all production processes, material flows, and machine interactions over 24-hour production cycles. Multiple datasets are provided for scenarios with varying numbers of AGVs transporting materials within the plant, under both normal operating conditions and abnormal situations, such as AGV malfunctions that disrupt production and affect data generation. 
 
 These datasets accompany the paper:
 
@@ -34,22 +32,28 @@ All files share a common time reference, enabling joint analysis across datasets
 
 ---
 
-### 2. Visual Components Python Scripts
+### 2. Digital model of an industrial plant scenario
+
+This repository includes the digital model of an industrial plant scenario. In particular, the implemented digital model represents a steel sheet pressing plant dedicated to the manufacturing of automobile doors. The model has been implemented using Visual Components [1] and has been used to generate the Smart Manufacturing datasets provided in this repository.
+
+---
+
+### 3. Visual Components Python Scripts
 
 This repository includes the Python script-type behaviours embedded in Visual Components that were used to:
 
 - Generate periodic and event-driven industrial messages  
 - Log communication events  
-- Log component positionand operational states
+- Log component position and operational states
 - Export datasets in CSV format  
 
 These scripts implement the data generation logic described in the paper.
 
-The industrial plant layout and the scripts implementing AGV malfunction modelling are maintained in a separate repository.
+The scripts implementing AGV malfunction modelling are provided and described with the digital model of the industrial plant scenario.
 
 ---
 
-### 3. MATLAB Analysis Scripts
+### 4. MATLAB Analysis Scripts
 
 The repository also provides MATLAB scripts used to analyze the datasets and reproduce key results from the paper, including:
 
@@ -71,6 +75,12 @@ These scripts are provided as reference implementations for further research.
 │   ├── scenario_3AGV_malfunctions/
 │   ├── scenario_5AGV_normal/
 │   └── scenario_5AGV_malfunctions/
+│
+├── Digital model of the industrial plant/
+│   ├── plant_layout
+│   ├── AGV malfunctions - python scripts/              # python scripts for implementing AGV's malfunctions
+│   ├── figures/                                        # Figures used in the README
+│   ├── README.md
 │
 ├── visual_components_scripts/
 │   ├── README.md
@@ -198,9 +208,7 @@ VISUAL COMPONENTS OY SHALL IN NO EVENT BE LIABLE FOR THE USE OF THE DATASETS GEN
 ---
 
 # Acknowledgements
-XXXXXXXX
-XXXXXXXX
-XXXXXXXX.
+This work has been funded by the European Union’s Horizon Europe Research and Innovation Programme under the Zero-SWARM project (No. 101057083), and the MCIN/AEI/10.13039/501100011033 (PID2023-150308OB-I00) and “European Union NextGenerationEU/PRTR” (TED2021-130436B-I00), and the Generalitat Valenciana (CIAICO/2024/167). 
 
 ---
 

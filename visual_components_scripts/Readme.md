@@ -82,9 +82,10 @@ The ComInfoSignal is used to dynamically update the varying parameter (e.g., the
 
 ## Message Logging and Dataset Generation
 
-The `MessageLogger` is a dedicated component developed to collect and store all relevant information generated during the simulation. It includes several script-based behaviours responsible for logging different types of data into CSV files.
+The `MessageLogger` is a dedicated component developed to collect and store all relevant information generated during the simulation. It includes several script-based behaviours responsible for logging different types of data into CSV files. 
+To create and add the MessageLogger to the layout, a basic component (for example, a cube) must first be inserted into the scenario. This basic component is then extended by adding the following behaviours in order to transform it into the MessageLogger component:
 
-### `Get&ConnectCommunicationModules` behaviour
+### `Get&ConnectCommunicationModules` and `CommCollector` behaviours
 
 The `Get&ConnectCommunicationModules` behaviour establishes connections between the `CommunicationModule` signal of every component in the scenario and the `CommCollector` behaviour within the `MessageLogger`. These connections are created at the start of the simulation through the `OnStart()` method.
 

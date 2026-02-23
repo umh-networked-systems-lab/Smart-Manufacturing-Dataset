@@ -2,9 +2,9 @@
 
 This repository includes the digital model of an industrial plant scenario. In particular, the implemented digital model represents a steel sheet pressing plant dedicated to the manufacturing of automobile doors. The model has been implemented using Visual Components [1]. 
 
-# Repository Structure
+# Folder Content
 
-The repository is organised as follows:
+This folder is organised as follows:
 
 ```text
 .
@@ -37,7 +37,7 @@ The plant is organized into three main areas: a storage warehouse for steel shee
   <em>(b) AGV transporting material.</em>
 </p>
 
-<p align="center">
+<p align="center">[]
   <img src="figures/Press_line.png" width="500">
 </p>
 
@@ -91,7 +91,7 @@ The plant is equipped with a Centralised Monitoring System (CMS) that periodical
 
 ### AGV Operation Malfunctions
 
-This section describes the modelling of AGV malfunctions in the industrial plant. The scripts developed and incorporated into the AGV components in Visual Components are available in this repository in the folder: [`AGV malfunctions - python scripts`](AGV malfunctions - python scripts/).
+This section describes the modelling of AGV malfunctions in the industrial plant. The scripts developed and incorporated into the AGV components in Visual Components are available in this repository in the folder: [`AGV malfunctions - python scripts`](AGV%20malfunctions%20-%20python%20scripts/).
 
 An AGV malfunction may result from the failure of any of its components or subsystems, including the drive unit, AGV software control system, laser navigation system, safety systems, attachments, battery, brake system, and steering system [2]. The probability of a malfunction occurring within a given time interval Δt follows an exponential distribution, e<sup>−λΔt</sup>, where λ denotes the failure rate. The failure rate λ is equal to 1/MTBF, where MTBF is the mean time between failures. When a malfunction occurs, the AGV halts and remains unavailable until it is repaired. The repair time also follows an exponential distribution, e<sup>−λΔt</sup>, where MTTR is the mean time to repair. Table II summarizes the failure rates for the different AGV subsystems [2].
 
@@ -135,7 +135,7 @@ Malfunctions in AGVs can be enabled or disabled using a new property defined in 
 </p>
 
 
-The `failuresScript` behaviour is available in the folder: [`AGV malfunctions - python scripts`](AGV malfunctions - python scripts/). Instructions on how to modify the `ResourceScript` behaviour are also provided in the same folder.
+The `failuresScript` behaviour is available in the folder: [`AGV malfunctions - python scripts`](AGV%20malfunctions%20-%20python%20scripts/). Instructions on how to modify the `ResourceScript` behaviour are also provided in the same folder.
 
 # References
 

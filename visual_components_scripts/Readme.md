@@ -21,7 +21,7 @@ These elements interact with existing component behaviours to generate both peri
 To incorporate the new data message generation functionality into a component, the following steps must be followed:
 
 1. Create and add the **CommunicationModule**, **ComTriggerSignal**, and **ComInfoSignal** signals to the component.
-2. Create a new scripty-type behaviour for the component and copy the code in the **CommunicationModuleScript** file provided in this repository.
+2. Create a new script-type behaviour for the component and copy the code in the **CommunicationModuleScript** file provided in this repository.
 3. Edit the list of messages in the CommunicationModuleScript for the particular component. 
 
 Finally, add the MessageLogger component to the scenario.

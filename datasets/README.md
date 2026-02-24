@@ -24,7 +24,7 @@ We adopt 3GPP TS 22.104 use cases to establish the characteristics and requireme
 
 **TABLE I. COMMUNICATION CHARACTERISTICS OF INDUSTRIAL MESSAGES**
 
-| Message | Description | Origin | Destination | Size (bytes) | Latency (ms) | Reliability (%) | ACK | Period (ms) | Related Use Case in [11] |
+| Message | Description | Origin | Destination | Size (bytes) | Latency (ms) | Reliability (%) | ACK | Period (ms) | Related Use Case in 3GPP TS 22.104 |
 |--------|-------------|--------|-------------|--------------|---------------|------------------|-----|--------------|--------------------------|
 | TransitMaterial | Sensor updates | Sensor in a storage cell | WMS | 64 | 100 | 99.99 | yes | – | Process and asset monitoring |
 | ServeMaterialCommand | Command to collect material from a storage cell | WMS | Crane | 1 kB | 50 | 99.9999 | yes | – | Control-to-Control (UC2) |

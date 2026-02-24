@@ -22,7 +22,7 @@ Figure 1 illustrates the data exchange among the devices and nodes involved in t
 
 We adopt 3GPP TS 22.104 use cases to establish the characteristics and requirements of the messages exchanged in our industrial plant scenario. The messages along with their characteristics and requirements are presented in next table. The table indicates, for each message, the corresponding use case that has been considered to establish its characteristics and communication requirements. The table also identifies for each message its origin and destination, size, latency and reliability requirement. In addition, the table indicates which messages require an acknowledgement from the destination and the period for periodic messages. 
 
-**TABLE III. COMMUNICATION CHARACTERISTICS OF INDUSTRIAL MESSAGES**
+**TABLE I. COMMUNICATION CHARACTERISTICS OF INDUSTRIAL MESSAGES**
 
 | Message | Description | Origin | Destination | Size (bytes) | Latency (ms) | Reliability (%) | ACK | Period (ms) | Related Use Case in [11] |
 |--------|-------------|--------|-------------|--------------|---------------|------------------|-----|--------------|--------------------------|

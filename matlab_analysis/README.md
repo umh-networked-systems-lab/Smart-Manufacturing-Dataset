@@ -12,7 +12,7 @@ The `analyze_dataset.m` file is a MATLAB script that analyzes the data traffic g
 
 Using this script, you can:
 
-## 1. Identify the Messages Present in the Dataset
+#### 1. Identify the Messages Present in the Dataset
 
 The script identifies the messages described in Table III of the referenced article that appear in the dataset:
 

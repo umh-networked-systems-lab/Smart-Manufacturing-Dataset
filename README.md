@@ -6,7 +6,7 @@ This repository provides open industrial datasets that capture the data generate
 
 These datasets accompany the paper:
 
-M. Carmen Lucas-Estañ, Javier Gozálvez, Eloy González-Amor, Jorge Gómez-Jerez, Fernando Ubis, "Open Industrial Datasets for Data-Driven Industrial Networks and Manufacturing Systems", in XXXX.
+Anonymous, "Open Industrial Datasets for Data-Driven Industrial Networks and Manufacturing Systems", in XXXX. The paper is currently under review, and full details will be provided upon acceptance. 
 
 Final version available at: XXXXX
 
@@ -34,7 +34,7 @@ All files share a common time reference, enabling joint analysis across datasets
 
 ### 2. Digital model of an industrial plant scenario
 
-This repository includes the digital model of an industrial plant scenario. In particular, the implemented digital model represents a steel sheet pressing plant dedicated to the manufacturing of automobile doors. The model has been implemented using Visual Components [1] and has been used to generate the Smart Manufacturing datasets provided in this repository.
+This repository includes the digital model of an industrial plant scenario. In particular, the implemented digital model represents a steel sheet stamping plant dedicated to the manufacturing of automobile doors. The model has been implemented using Visual Components [1] and has been used to generate the Smart Manufacturing datasets provided in this repository.
 
 ---
 
@@ -78,18 +78,22 @@ These scripts are provided as reference implementations for further research.
 │
 ├── Digital model of the industrial plant/
 │   ├── plant_layout
-│   ├── AGV malfunctions - python scripts/              # python scripts for implementing AGV's malfunctions
 │   ├── figures/                                        # Figures used in the README
 │   ├── README.md
 │
 ├── visual_components_scripts/
 │   ├── README.md
 │   ├── CommunicationModule.py
-│   └── MessageLogger.py
+│   ├── CommCollector.py
+│   ├── StateCollector.py
+│   ├── PositionCollector.py
+│   ├── Get&ConnectCommunicationModules.py
+│   ├── MessageLogger.py
+│   └── AGV malfunctions/              # python scripts for implementing AGV's malfunctions
 │
 ├── matlab_analysis/
-│   ├── XXXXXX.m
-│   ├── XXXXXX.m
+│   ├── analyze_dataset.m
+│   ├── represent_data_time.m
 │   └── ...
 │
 ├── figures/
@@ -192,14 +196,14 @@ The datasets are suitable for:
 ---
 
 # Contact
-Feel free to contact the corresponding authors M.Carmen Lucas-Estañ (m.lucas@umh.es) or Javier Gozálvez (j.gozalvez@umh.es) if you have any question about the datasets.
+Anonymous.
 
 ---
 
 # License
-The code and layout is protected under the CC-SA 4.0 license.
+The datasets and scripts are protected under the CC-SA 4.0 license.
 
-Copyright (c) 2026 Universidad Miguel Hernández de Elche
+Copyright (c) 2026 XXX
 
 The datasets used in the research presented in this article, and distributed as CC-SA 4.0, have been created using the 3D simulation solution Visual Components Premium 4.0 (Release 4.10). The simulations for generating the datasets have been done using the simulation models available in Visual Components´ electronic catalog, which simulate real equipment. Use of Visual Components 4.0 (Release 4.10) requires a valid license and acceptance of the EULA.
 
@@ -208,7 +212,7 @@ VISUAL COMPONENTS OY SHALL IN NO EVENT BE LIABLE FOR THE USE OF THE DATASETS GEN
 ---
 
 # Acknowledgements
-This work has been funded by the European Union’s Horizon Europe Research and Innovation Programme under the Zero-SWARM project (No. 101057083), and the MCIN/AEI/10.13039/501100011033 (PID2023-150308OB-I00) and “European Union NextGenerationEU/PRTR” (TED2021-130436B-I00), and the Generalitat Valenciana (CIAICO/2024/167). 
+
 
 ---
 

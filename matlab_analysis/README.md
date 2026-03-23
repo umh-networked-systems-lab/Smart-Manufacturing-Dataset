@@ -106,7 +106,3 @@ represent_data_time(T_line1_aperiodic.Timestamp, ...
 T_line1_aperiodic is obtained after executing the `analyze_dataset` script.
 
 ------------------------------------------------------------------------
-
-# Reference
-
-M. Carmen Lucas-Estañ, J. Gozálvez, E. González-Amor, J. Gómez-Jerez, F. Ubis,\"Open Industrial Datasets for Data-Driven Industrial Networks and Manufacturing Systems", XXXX.

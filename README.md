@@ -85,7 +85,7 @@ These scripts are provided as reference implementations for further research.
 ├── Digital model of the industrial plant/
 │   ├── plant_layout
 │   ├── figures/                                        # Figures used in the README
-│   ├── README.md
+│   └── README.md
 │
 ├── visual_components_scripts/
 │   ├── README.md
@@ -94,7 +94,6 @@ These scripts are provided as reference implementations for further research.
 │   ├── StateCollector.py
 │   ├── PositionCollector.py
 │   ├── Get&ConnectCommunicationModules.py
-│   ├── MessageLogger.py
 │   └── AGV malfunctions/              # python scripts for implementing AGV's malfunctions
 │
 ├── matlab_analysis/

@@ -1,6 +1,6 @@
 
 
-This repository includes the digital model of an industrial plant scenario. In particular, the implemented digital model represents a steel sheet pressing plant dedicated to the manufacturing of automobile doors. The model has been implemented using Visual Components [1]. 
+This folder includes the digital model of an industrial plant scenario. In particular, the implemented digital model represents a steel sheet pressing plant dedicated to the manufacturing of automobile doors. The model has been implemented using Visual Components [1]. 
 
 # Folder Content
 
@@ -36,7 +36,7 @@ The plant is organized into three main areas: a storage warehouse for steel shee
   <em>(b) AGV transporting material.</em>
 </p>
 
-<p align="center">[]
+<p align="center">
   <img src="figures/Press_line.png" width="500">
 </p>
 

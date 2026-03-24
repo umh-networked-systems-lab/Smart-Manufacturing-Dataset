@@ -58,5 +58,5 @@ We adopt 3GPP TS 22.104 use cases to establish the characteristics and requireme
 ---
 # References
 
-[1] M. Carmen Lucas-Estañ, Javier Gozálvez, Eloy González-Amor, Jorge Gómez-Jerez, Fernando Ubis, "Open Industrial Datasets for Data-Driven Industrial Networks and Manufacturing Systems", in XXXX.
+[1] XXXXX, "Open Industrial Datasets for Data-Driven Industrial Networks and Manufacturing Systems", in XXXX.
 

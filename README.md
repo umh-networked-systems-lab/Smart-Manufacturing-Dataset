@@ -1,5 +1,11 @@
 # Smart Manufacturing Dataset
 
+This repository has been created in an anonymized form to support the peer review process of a manuscript currently under review.
+
+The datasets provided here are part of the work presented in the submitted paper. In accordance with the double-anonymized review requirements of the journal, all information that could reveal the identity of the authors has been intentionally omitted.
+
+Once the review process is completed, the repository will be updated to include full author information and any additional relevant details.
+
 ## Overview
 
 This repository provides open industrial datasets that capture the data generated across an entire plant, together with the identity, position (including mobile nodes), and operational state of the plant components. The datasets were generated using a detailed digital model of an industrial plant developed in Visual Components [1], that is also available in this repository. The model simulates all production processes, material flows, and machine interactions over 24-hour production cycles. Multiple datasets are provided for scenarios with varying numbers of AGVs transporting materials within the plant, under both normal operating conditions and abnormal situations, such as AGV malfunctions that disrupt production and affect data generation. 
